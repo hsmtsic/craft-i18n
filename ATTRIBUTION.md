@@ -670,7 +670,8 @@ an independent native speaker and await live RTL validation.
 
 ## Japanese WordCraft missing-font strings
 
-24 Japanese (`ja`) rows in `locales/ja/wordcraft.tsv` for the missing-font status bar button and menu
-and the Get the Missing Fonts dialog were written with AI assistance from the English source strings.
+20 Japanese (`ja`) rows in `locales/ja/wordcraft.tsv` for the missing-font status bar button and menu
+and the Get the Missing Fonts dialog were written by @hsmtsic with AI assistance from the English
+source strings.
 They were reviewed by a native Japanese speaker and by an AI reviewer. No other product's
 localisation, string table, or translated UI was consulted.
